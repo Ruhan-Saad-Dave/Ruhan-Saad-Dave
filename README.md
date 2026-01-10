@@ -1,11 +1,11 @@
 # About me
 Greetings dear curious one, thank you for sparing a moment to know more about me.
-<br>I am Ruhan Saad Dave, a computer science student studing in 2nd year at Dr.D.Y.Patil Institute of Engineering, Management and Research, Akurdi. My interest in making computer software is a result of many years of video game addiction, particularly "Minecraft", where a sudden realization made me want to use my creativity and problem solving skills to build software systems. 
+<br>I am Ruhan Saad Dave, a computer science student studing in 3rd year at Dr.D.Y.Patil Institute of Engineering, Management and Research, Akurdi. My interest in making computer software is a result of many years of video game addiction, particularly "Minecraft", where a sudden realization made me want to use my creativity and problem solving skills to build software systems. 
 <br> I have a great interest in Artificial Intelligence, Robotics and Gaming. Here are some more details about me:
 
 ---
 
-- Languages:    Python, C++, SQL
+- Languages:    Python, SQL
 - Framework:   NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Kivy, Beautiful Soup, Selenium, Ultralytics, OpenCV, Tensorflow, Transformers
 - Tools:               Excel, Power Point, MySQL, ChatGPT, Git.
 - Platforms:      Jupyter Notebook, Visual Studios Code, Google Colab, Hugging Face Spaces, Cursor AI
