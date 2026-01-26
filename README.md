@@ -1,27 +1,31 @@
-# About me
-Greetings dear curious one, thank you for sparing a moment to know more about me.
-<br>I am Ruhan Saad Dave, a computer science student studing in 3rd year at Dr.D.Y.Patil Institute of Engineering, Management and Research, Akurdi. My interest in making computer software is a result of many years of video game addiction, particularly "Minecraft", where a sudden realization made me want to use my creativity and problem solving skills to build software systems. 
-<br> I have a great interest in Artificial Intelligence, Robotics and Gaming. Here are some more details about me:
+# Hi, I'm Ruhan Saad Dave! 🚀
+
+I am a **Computer Engineering student** at Dr. D.Y.Patil Institute  with a passion for building **Agentic AI systems** and full-stack applications. I focus on bridging the gap between raw AI models and production-ready user experiences.
+
+### 🛠️ My Tech Stack
+
+- **GenAI:** LangChain, LangGraph, LlamaIndex, RAG, MCP 
+- **ML & Vision:** PyTorch, TensorFlow, OpenCV, YOLO, MediaPipe 
+- **Backend & Web:** FastAPI, React, Beautiful Soup, Python 
+- **Data & DevOps:** PostgreSQL, MongoDB, Docker, Kubernetes, GCP 
+
+### 🌟 Featured Projects
+
+#### [TalkCouch](https://github.com/Ruhan-Saad-Dave/TalkCouch)
+A real-time AI interaction platform engineered with **FastAPI** and **React**. I focused on optimizing data pipelines for low-latency dialogues and used **Docker** for scalable deployment.
+
+#### [NeoFinance](https://github.com/Ruhan-Saad-Dave/NeoFinance)
+An AI-powered financial research tool built using **Gemini Pro** and **Gradio**. It features automated data-extraction layers to turn live market news into actionable insights.
+
+### 📈 Academic Background
+- **B.E. in Computer Engineering** (Current 3rd Year) | SGPA: **9.11** 
+- **CBSE 12th:** 95.8% 
+- **CBSE 10th:** 93% 
+
+### 📫 How to reach me:
+- [**LinkedIn**](https://www.linkedin.com/in/ruhan-dave/)
+- [**Email**](mailto:ruhandave2003@gmail.com)
+- [**LeetCode**](https://leetcode.com/u/Ruhan_Dave/)
 
 ---
-
-- Languages:    Python, SQL
-- Framework:   NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Kivy, Beautiful Soup, Selenium, Ultralytics, OpenCV, Tensorflow, Transformers
-- Tools:               Excel, Power Point, MySQL, ChatGPT, Git.
-- Platforms:      Jupyter Notebook, Visual Studios Code, Google Colab, Hugging Face Spaces, Cursor AI
-- Expertise:       Prompt Engineering, Machine Learning, Data Analysis, Database Management System, Web Scraping, Computer Vision, AI Chatbot
-
-<!--
-**Ruhan-Saad-Dave/Ruhan-Saad-Dave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*"I believe the best learning happens while breaking and fixing code."*
