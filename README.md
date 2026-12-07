@@ -1,31 +1,30 @@
-# Hi, I'm Ruhan Saad Dave! 🚀
+### Hi, I'm Ruhan Saad Dave
 
-I am a **Computer Engineering student** at Dr. D.Y.Patil Institute  with a passion for building **Agentic AI systems** and full-stack applications. I focus on bridging the gap between raw AI models and production-ready user experiences.
-
-### 🛠️ My Tech Stack
-
-- **GenAI:** LangChain, LangGraph, LlamaIndex, RAG, MCP 
-- **ML & Vision:** PyTorch, TensorFlow, OpenCV, YOLO, MediaPipe 
-- **Backend & Web:** FastAPI, React, Beautiful Soup, Python 
-- **Data & DevOps:** PostgreSQL, MongoDB, Docker, Kubernetes, GCP 
-
-### 🌟 Featured Projects
-
-#### [TalkCouch](https://github.com/Ruhan-Saad-Dave/TalkCouch)
-A real-time AI interaction platform engineered with **FastAPI** and **React**. I focused on optimizing data pipelines for low-latency dialogues and used **Docker** for scalable deployment.
-
-#### [NeoFinance](https://github.com/Ruhan-Saad-Dave/NeoFinance)
-An AI-powered financial research tool built using **Gemini Pro** and **Gradio**. It features automated data-extraction layers to turn live market news into actionable insights.
-
-### 📈 Academic Background
-- **B.E. in Computer Engineering** (Current 3rd Year) | SGPA: **9.11** 
-- **CBSE 12th:** 95.8% 
-- **CBSE 10th:** 93% 
-
-### 📫 How to reach me:
-- [**LinkedIn**](https://www.linkedin.com/in/ruhan-dave/)
-- [**Email**](mailto:ruhandave2003@gmail.com)
-- [**LeetCode**](https://leetcode.com/u/Ruhan_Dave/)
+Final Year Computer Engineering student at Dr. D.Y. Patil Institute of Engineering, Management and Research (**8.99 SGPA**). I focus on building practical AI/ML applications and reliable backend systems—learning best by building, breaking, and shipping real software.
 
 ---
-*"I believe the best learning happens while breaking and fixing code."*
+
+### Tech Stack
+- **Languages:** Python, C/C++, TypeScript, JavaScript, SQL
+- **AI / ML:** PyTorch, TensorFlow, Scikit-learn, LangChain, LangGraph, LlamaIndex, RAG, MCP, Hugging Face, OpenCV
+- **Backend & Web:** FastAPI, React, Three.js, Node.js, REST APIs, Gradio
+- **Databases & DevOps:** PostgreSQL, MongoDB, Docker, GCP (Cloud Run, Cloud SQL), Linux, Git, CI/CD
+
+---
+
+### Featured Projects
+- **[ARES (NASA Space Apps Challenge 2026)](https://github.com/AdwaiyP/ARESMAP)** ([Live Demo](https://ares-map.onrender.com/)) — Martian EVA navigation & 3D terrain explorer (FastAPI, Three.js, MongoDB, Docker) with A\*/Theta\* pathfinding, voxel raycasting (-6.8% climb), and spatial LRU caching (16.7× faster terrain generation).
+- **[TalkCouch](https://github.com/Ruhan-Saad-Dave/TalkCouch)** — Multimodal speech & communication coach (React 19, TypeScript, FastAPI, LangChain, Gemini 2.5) with token-by-token NDJSON streaming and an end-to-end WebM/WAV audio pipeline.
+- **[NeoFinance](https://github.com/Ruhan-Saad-Dave/NeoFinance)** — Agentic financial assistant using Gemini 1.5 Pro function calling (15 tools), Whisper voice input, and a custom PyTorch time-series Transformer prototype.
+- **Campus Digital Appraisal Platform (Intern)** — Built FastAPI REST APIs, hierarchical RBAC, and GCP Cloud Run/Cloud SQL infrastructure across 8 campus schools, cutting administrative turnaround time by ~80%.
+
+---
+
+### Highlights
+- **1st Place — HackSphere Hackathon:** Built an AI code-learning platform with a fine-tuned open-source Hugging Face model.
+- **Academics:** B.E. Computer Engineering (8.99 SGPA) · CBSE 12th: 95.8% · CBSE 10th: 93.0%
+
+---
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/ruhan-dave/) · [LeetCode](https://leetcode.com/u/Ruhan_Dave/) · [Email](mailto:ruhandave2003@gmail.com)
